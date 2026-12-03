@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fikret Can Gürbüz — Siber Güvenlik</title>
+  <meta name="description" content="Fikret Can Gürbüz — siber güvenlik öğrencisi, penetration tester ve backend developer." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>▍</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <img id="photo" class="photo" alt="" width="112" height="112" />
+      <div>
+        <p class="mono muted">~/cv</p>
+        <h1 id="name"></h1>
+        <p id="title" class="accent mono"></p>
+        <nav id="contact" class="contact"></nav>
+      </div>
+    </header>
+
+    <section>
+      <h2>Hakkımda</h2>
+      <p id="about" class="lead"></p>
+    </section>
+
+    <section>
+      <h2>Deneyim</h2>
+      <div id="experience"></div>
+    </section>
+
+    <section>
+      <h2>Projeler</h2>
+      <div id="projects" class="grid"></div>
+    </section>
+
+    <div class="cols">
+      <section>
+        <h2>Eğitim</h2>
+        <div id="education"></div>
+      </section>
+      <section>
+        <h2>Dil</h2>
+        <div id="languages"></div>
+      </section>
+    </div>
+
+    <section>
+      <h2>Yetkinlikler</h2>
+      <ul id="skills" class="tags"></ul>
+    </section>
+
+    <footer class="muted mono">
+      <a href="/resume-fikretcangurbuz.pdf" download>↓ CV (PDF)</a>
+      <span>·</span>
+      <span>Sorunuz mu var? Sağ alttaki asistana sorun.</span>
+    </footer>
+  </main>
+
+  <!-- Chat widget -->
+  <button id="chat-toggle" class="chat-toggle" aria-label="Asistanı aç" aria-expanded="false">
+    <span class="mono">&gt;_</span> Bana sor
+  </button>
+  <aside id="chat" class="chat" hidden aria-label="CV asistanı">
+    <div class="chat-head">
+      <div>
+        <strong>CV Asistanı</strong>
+        <span class="muted small">Gemini ile çalışır</span>
+      </div>
+      <button id="chat-close" class="icon-btn" aria-label="Kapat">×</button>
+    </div>
+    <div id="chat-log" class="chat-log" aria-live="polite"></div>
+    <div id="chat-suggest" class="suggest">
+      <button>Hangi alanlarda deneyimli?</button>
+      <button>Sızma testi deneyimi neler?</button>
+      <button>What projects has he built?</button>
+    </div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" type="text" maxlength="1000" placeholder="Bir soru yazın…" autocomplete="off" required />
+      <button type="submit" aria-label="Gönder">↵</button>
+    </form>
+  </aside>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+{
+  "name": "Fikret Can Gürbüz",
+  "title": "Siber Güvenlik Öğrencisi",
+  "photo": "/photo.jpg",
+  "about": "Ben Fikret. Yaklaşık beş yıl boyunca freelance web geliştiricisi olarak çalıştıktan sonra son dört yıldır kendimi siber güvenlik alanında geliştiriyorum. Boğaziçi Üniversitesi 2. sınıf öğrencisiyim ve üniversitemin siber güvenlik kulübü BUSiber'in başkanlığını yürütüyorum. Kulüp bünyesinde öğrencilere uygulamalı güvenlik eğitimleri veriyor, aynı zamanda bir yıldır şirketlere BUSiber ile sızma testi yapıyorum. Sürekli öğrenmeye önem veren, teknik derinliği hedefleyen ve siber güvenliğin tüm alanlarında uzmanlaşmaya kararlı biriyim.",
+  "contact": {
+    "email": "can@gurbuz.co",
+    "website": "https://fikretcan.com"
+  },
+  "experience": [
+    {
+      "role": "Başkan / Eğitimci",
+      "org": "BUSiber Öğrenci Kulübü",
+      "period": "Ocak 2025 – Günümüz",
+      "points": [
+        "Siber güvenliğe ilgili öğrencilere sene başından itibaren özellikle yaygın web zafiyetleri ve temel siber güvenlik konseptlerini öğrettim.",
+        "Okulun CTF yarışma takımını kurmaya çalışıyorum; bu sayede üniversitemizde siber güvenlik alanında daha fazla kişi yetişebilir."
+      ]
+    },
+    {
+      "role": "Penetration Tester",
+      "org": "BUSİBER Siber Güvenlik A.Ş.",
+      "period": "Ekim 2024 – Günümüz",
+      "points": [
+        "Bölüm başkanımız Bilgin Metin ile endüstrisinde öncü firmalara hem çevrimiçi hem de fiziksel sızma testleri yapıp gerçek bir test ortamına katkıda bulunma fırsatı buldum.",
+        "Gerçek şirket ortamlarında zafiyetler keşfettim."
+      ]
+    },
+    {
+      "role": "Serbest Backend Developer",
+      "org": "Freelance",
+      "period": "Haziran 2018 – Günümüz",
+      "points": [
+        "Mevcut projelerde küçük hata düzeltmeleri ve iyileştirmeler yaptım.",
+        "Cloud sistemleri ve özellikle Python tabanlı backend yazılımlarında projeler geliştirdim. Web sitelerinin veri tabanlarını düzenledim. Geniş çaplı projeler için karmaşık API'lar hazırladım."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Tercihim Doğru",
+      "period": "Aralık 2024",
+      "points": [
+        "Django ve Next.js kullanarak full-stack bir forum/koçluk uygulaması kodladım.",
+        "Proje gerekli yatırımı alamadığı için yayınlanmadı; ancak şu an hâlâ birkaç öğrenci yayımlamak için üzerinde çalışıyor."
+      ]
+    },
+    {
+      "name": "Anthropic LLM Bilgi Açığı",
+      "period": "Temmuz 2025",
+      "points": [
+        "Claude API'da prompt kullanarak diğer kullanıcıların chatlerini okumaya yarayan bir açık buldum.",
+        "Açığı raporlayamadan Anthropic API sistemini değiştirdi ve açık kapandı."
+      ]
+    },
+    {
+      "name": "Open Exploiter",
+      "period": "Haziran 2025",
+      "points": [
+        "ESP32 kullanarak Flipper Zero alternatifi yapmaya çalışıyorum.",
+        "Daha çok bir hobi projesi olan Open Exploiter hâlâ geliştirme aşamasında; projeyi geliştirirken RFID ve IR gibi sinyal teknolojilerinin güvenliği hakkında tecrübe kazandım."
+      ]
+    },
+    {
+      "name": "OMW Handshake Bulucu",
+      "period": "Aralık 2020",
+      "points": [
+        "Günlük hayatta dolaşırken düzenli olarak WiFi handshake arayan ve bulduğunda otomatik olarak bir sunucuya gönderen bir proje.",
+        "Handshake'ler sunucuda otomatik olarak deneniyor; şifre bulunduğunda bulunduğu konumla birlikte daha sonra bağlanmak üzere kaydediliyor. Geliştirme aşamasında."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Boğaziçi Üniversitesi",
+      "degree": "Yönetim Bilişim Sistemleri",
+      "period": "2024 –"
+    }
+  ],
+  "skills": [
+    "Ofansif Güvenlik",
+    "Web Sızma Testleri",
+    "Bulut Altyapısı Güvenliği",
+    "OSINT ve Web Enumeration",
+    "CTF ve OffSec Pratikleri",
+    "Whitebox Testler",
+    "Python / Django",
+    "Next.js",
+    "API Geliştirme"
+  ],
+  "languages": [
+    { "name": "Türkçe", "level": "Ana dil" },
+    { "name": "İngilizce", "level": "C1 / IELTS 7.5" }
+  ]
+}
