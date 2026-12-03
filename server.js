@@ -4,7 +4,7 @@ import { GoogleGenAI } from "@google/genai";
 
 const PORT = process.env.PORT || 3000;
 // Tried in order; falls back when a model is overloaded or unavailable.
-const MODELS = (process.env.GEMINI_MODELS || "gemini-3.8-flash,gemini-3.5-flash,gemini-2.5-flash")
+const MODELS = (process.env.GEMINI_MODELS || "gemini-3.8-flash,gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite")
   .split(",").map((m) => m.trim()).filter(Boolean);
 const cv = JSON.parse(readFileSync(new URL("./cv.json", import.meta.url), "utf8"));
 
