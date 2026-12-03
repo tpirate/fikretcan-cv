@@ -2,7 +2,7 @@
   "name": "Fikret Can Gürbüz",
   "title": "Siber Güvenlik Öğrencisi",
   "photo": "/photo.jpg",
-  "about": "Ben Fikret. Yaklaşık beş yıl boyunca freelance web geliştiricisi olarak çalıştıktan sonra son dört yıldır kendimi siber güvenlik alanında geliştiriyorum. Boğaziçi Üniversitesi 2. sınıf öğrencisiyim ve üniversitemin siber güvenlik kulübü BUSiber'in başkanlığını yürütüyorum. Kulüp bünyesinde öğrencilere uygulamalı güvenlik eğitimleri veriyor, aynı zamanda bir yıldır şirketlere BUSiber ile sızma testi yapıyorum. Sürekli öğrenmeye önem veren, teknik derinliği hedefleyen ve siber güvenliğin tüm alanlarında uzmanlaşmaya kararlı biriyim.",
+  "about": "Ben Fikret. Yaklaşık beş yıl boyunca freelance web geliştiricisi olarak çalıştıktan sonra son dört yıldır kendimi siber güvenlik alanında geliştiriyorum. Boğaziçi Üniversitesi 2. sınıf öğrencisiyim. Mayıs 2026'ya kadar üniversitemin siber güvenlik kulübü BUSiber'in başkanlığını yürüttüm ve kulüp bünyesinde öğrencilere uygulamalı güvenlik eğitimleri verdim. Aynı zamanda BUSiber ile şirketlere sızma testi yapıyorum. Sürekli öğrenmeye önem veren, teknik derinliği hedefleyen ve siber güvenliğin tüm alanlarında uzmanlaşmaya kararlı biriyim.",
   "contact": {
     "email": "can@gurbuz.co",
     "website": "https://fikretcan.com"
@@ -11,10 +11,10 @@
     {
       "role": "Başkan / Eğitimci",
       "org": "BUSiber Öğrenci Kulübü",
-      "period": "Ocak 2025 – Günümüz",
+      "period": "Ocak 2025 – Mayıs 2026",
       "points": [
         "Siber güvenliğe ilgili öğrencilere sene başından itibaren özellikle yaygın web zafiyetleri ve temel siber güvenlik konseptlerini öğrettim.",
-        "Okulun CTF yarışma takımını kurmaya çalışıyorum; bu sayede üniversitemizde siber güvenlik alanında daha fazla kişi yetişebilir."
+        "Okulun CTF yarışma takımını kurmak için çalıştım; amacım üniversitemizde siber güvenlik alanında daha fazla kişinin yetişmesiydi."
       ]
     },
     {
